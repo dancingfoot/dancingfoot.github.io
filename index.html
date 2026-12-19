@@ -1,32 +1,30 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dancingfoot — João Oliveira</title><style>
-body{margin:0;background:#101014;color:#f2f0eb;font-family:Georgia,serif}
-main{max-width:920px;margin:0 auto;padding:64px 24px 80px}
-.kicker{font-family:system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#ffc85a}
-h1{font-size:56px;font-weight:normal;margin:12px 0}
-.lede{font-size:21px;line-height:1.6;color:#cfcbc2;max-width:700px}
-nav{font-family:system-ui,sans-serif;margin:28px 0} nav a{color:#7dd3fc;margin-right:18px;text-decoration:none}
-a.card{display:block;background:#1b1b21;border:1px solid #33333d;border-radius:14px;padding:24px;margin:16px 0;color:inherit;text-decoration:none}
-a.card:hover{border-color:#ffc85a}.card h2{margin:4px 0 8px;font-weight:normal;font-size:28px}
-.card p{margin:0;color:#bdb8ad;line-height:1.6}.tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#ffc85a}
-footer{margin-top:56px;font-family:system-ui,sans-serif;font-size:13px;color:#888}
-</style></head><body><div style="background:#ffc85a;color:#111;font-family:system-ui,sans-serif;text-align:center;padding:12px;font-weight:bold;letter-spacing:.08em">🚧 UNDER CONSTRUCTION — full site coming soon 🚧</div><main>
+*{box-sizing:border-box}body{margin:0;background:#000;color:#fff;font-family:Helvetica,Arial,sans-serif}
+.banner{background:#ffc85a;color:#111;text-align:center;padding:12px;font-weight:bold;letter-spacing:.08em}
+main{max-width:1100px;margin:0 auto;padding:64px 24px 80px}
+.kicker{letter-spacing:.28em;text-transform:uppercase;font-size:12px;color:#39ff6a}
+h1{font-size:clamp(56px,11vw,128px);line-height:.95;margin:14px 0;text-transform:uppercase;letter-spacing:-.02em}
+.laser{height:3px;background:#39ff6a;box-shadow:0 0 18px #39ff6a;margin:28px 0}
+.lede{color:#d8d8d8;line-height:1.6;font-size:19px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:40px}
+.card{border:1px solid #2a2a2a;padding:22px;text-decoration:none;color:#fff;background:#070707}
+.card:hover{border-color:#39ff6a}.card .tag{color:#39ff6a;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.card h2{margin:10px 0;font-size:26px}.card p{color:#aaa;line-height:1.55}
+nav{margin-top:44px;display:flex;gap:22px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;border-bottom:2px solid #39ff6a;padding-bottom:3px}
+footer{color:#666;margin-top:64px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+</style></head><body>
+<div class="banner">🚧 UNDER CONSTRUCTION — full site coming soon 🚧</div>
+<main>
 <div class="kicker">Lisbon · Light · Screens · Physics</div>
-<h1>Dancingfoot</h1>
-<p class="lede">João Oliveira builds installations with light, mismatched screens and
-playful physics — finished works, research projects, videos and documentation.</p>
-<nav><a href="jumbotron.html">Jumbotron Wall</a><a href="laser.html">Laser Line over Water</a>
-<a href="portfolio.html">Finished Projects</a><a href="utilities.html">Utilities &amp; VSTs</a>
-</nav>
-<a class="card" href="jumbotron.html"><div class="tag">Research project · In development</div>
-<h2>Jumbotron Wall</h2><p>Desktop screens, tablets and phones as one wall. Physics balls fall
-screen to screen across the real gaps; visual illusions break the image out into the room.
-Reference board, colour palette, mockups and illusion proposals inside.</p></a>
-<a class="card" href="laser.html"><div class="tag">Research project · In development</div>
-<h2>Laser Line over Water</h2><p>An adapter for a laser that creates a line of light over
-water and mist — a horizon you can interrupt and reshape.</p></a>
-<a class="card" href="portfolio.html"><div class="tag">Finished works</div>
-<h2>Finished Projects</h2><p>Completed projects with video, photos and written documentation.
-First finished works land here.</p></a>
+<h1>Dancing<br>foot</h1>
+<div class="laser"></div>
+<p class="lede">João Oliveira builds installations with light, mismatched screens and playful physics — finished works, research projects, videos and documentation.</p>
+<div class="grid">
+<a class="card" href="jumbotron.html"><div class="tag">Research project · In development</div><h2>Jumbotron Wall</h2><p>A wall of mismatched screens treated as one surface. Physics balls fall screen to screen, across the real gaps.</p></a>
+<a class="card" href="laser.html"><div class="tag">Research project · In development</div><h2>Laser Line over Water</h2><p>An adapter creating a line of laser light over water for effects and installation.</p></a>
+<a class="card" href="portfolio.html"><div class="tag">Finished works</div><h2>Finished Projects</h2><p>Street Music Ensemble, Aug Tree, FB01, NatalDigital, Street Studio and more.</p></a>
+</div>
+<nav><a href="about.html">About / Biography</a><a href="utilities.html">Utilities, Apps &amp; VSTs</a><a href="portfolio.html">Portfolio videos</a></nav>
 <footer>Dancingfoot · João Oliveira · Lisbon</footer>
-<p><a href="about.html">About / Biography →</a></p></main></body></html>
+</main></body></html>
