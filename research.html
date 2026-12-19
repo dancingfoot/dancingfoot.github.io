@@ -12,8 +12,14 @@ h1{font-family:'Archivo Narrow',Oswald,sans-serif;font-size:64px;line-height:.95
 .card h2{font-family:'Archivo Narrow',Oswald,sans-serif;font-size:32px;margin:10px 0 6px}.card h2 span{color:#e8a91c}
 .card p{color:#b8b2a4;line-height:1.5}.view{display:inline-block;border:1.5px solid #e8a91c;color:#e8a91c;border-radius:999px;padding:8px 18px;text-decoration:none;font-weight:700;font-size:12px}
 nav{display:flex;gap:18px;padding:18px 22px}nav a{color:#f5f1e8;text-decoration:none;border-bottom:2px solid #e8a91c;padding-bottom:3px}
+
+.menuwrap{position:relative}.menuwrap summary{list-style:none;cursor:pointer}.menuwrap summary::-webkit-details-marker{display:none}
+.menupanel{position:absolute;right:0;top:42px;z-index:10;background:#111;border-radius:14px;padding:14px 18px;display:flex;flex-direction:column;gap:12px;min-width:210px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.menupanel a{color:#f5f1e8;text-decoration:none;font-family:Inter,Helvetica,Arial,sans-serif;font-size:15px;font-weight:600}
+.menupanel a:hover{color:#e8a91c}.watch{color:#111;text-decoration:none}
+.menu{border:1.5px solid #111;border-radius:999px;padding:5px 14px;font-size:12px}
 </style></head><body><div class="wrap">
-<section class="ochre"><div class="top"><div>* DANCINGFOOT</div><div>MENU</div></div>
+<section class="ochre"><div class="top"><div>* DANCINGFOOT</div><details class="menuwrap"><summary class="menu">MENU</summary><div class="menupanel"><a href="index.html">Home</a><a href="portfolio.html">Finished Projects</a><a href="jumbotron.html">Jumbotron Wall</a><a href="laser.html">Laser Line over Water</a><a href="about.html">About / Biography</a></div></details></div>
 <h1>Current<br>Research*</h1><p>Projects in development by the Dancingfoot collective.</p></section>
 <section class="black"><div class="kicker">● IN DEVELOPMENT</div>
 <div class="card"><span class="tag">RESEARCH</span><h2>Jumbotron Wall<span>.</span></h2><p>Mismatched screens as one surface; physics balls fall across the real gaps, visual illusions break out of the screens.</p><a class="view" href="jumbotron.html">VIEW →</a></div>
